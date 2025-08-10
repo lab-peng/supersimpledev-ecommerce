@@ -1,9 +1,10 @@
-import './header.css';
+import './home-header.css';
 import './HomePage.css';
 
 export function HomePage() {
   return (
     <>
+    <title>Home</title>
         <div className="header">
         <div className="left-section">
             <a href="index.html" className="header-link">
